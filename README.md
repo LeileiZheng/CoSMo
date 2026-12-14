@@ -1,5 +1,7 @@
 # CoSMo
 
+Code for paper: Web API Recommendation for Mashup Development via LLM-Guided Collaborative Semantics Modeling
+
 Core implementation of the CoSMo API recommendation method. It combines a
 LoRA-adapted causal language model with category-guided cross-attention and a
 learnable fusion weight. Mashup descriptions and categories enter the prompt;
