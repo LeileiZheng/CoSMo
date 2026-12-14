@@ -1,0 +1,10 @@
+# Versions from the local llama32 environment used to validate this release.
+# Select a PyTorch build suitable for your CUDA installation.
+torch==2.9.0
+transformers==4.57.1
+peft==0.17.1
+pytorch-lightning==2.5.6
+accelerate==1.11.0
+numpy==2.2.6
+pandas==2.3.3
+tensorboard==2.20.0
